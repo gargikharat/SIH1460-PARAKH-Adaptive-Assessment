@@ -1,1 +1,0 @@
-# SIH1460-PARAKH-Adaptive-Assessment
