@@ -1,0 +1,137 @@
+[
+  {
+    "id": "Q101",
+    "subject": "Data Structures",
+    "topic": "Arrays",
+    "difficulty_level": 1,
+    "question": "What is the time complexity to access an element in an array by index?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n^2)"],
+    "correct_option": "O(1)"
+  },
+  {
+    "id": "Q102",
+    "subject": "Data Structures",
+    "topic": "Linked Lists",
+    "difficulty_level": 2,
+    "question": "Which data structure is best suited for implementing a FIFO (First-In-First-Out) queue?",
+    "options": ["Stack", "Singly Linked List with tail pointer", "Binary Search Tree", "Array without pointers"],
+    "correct_option": "Singly Linked List with tail pointer"
+  },
+  {
+    "id": "Q103",
+    "subject": "Data Structures",
+    "topic": "Trees",
+    "difficulty_level": 3,
+    "question": "What is the worst-case time complexity for searching an element in an unbalanced Binary Search Tree (BST)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correct_option": "O(n)"
+  },
+  {
+    "id": "Q104",
+    "subject": "Data Structures",
+    "topic": "Graphs",
+    "difficulty_level": 4,
+    "question": "Which algorithm is guaranteed to find the shortest path in a weighted graph with non-negative edge weights?",
+    "options": ["Depth-First Search (DFS)", "Breadth-First Search (BFS)", "Dijkstra's Algorithm", "Kruskal's Algorithm"],
+    "correct_option": "Dijkstra's Algorithm"
+  },
+  {
+    "id": "Q105",
+    "subject": "Data Structures",
+    "topic": "Advanced Trees",
+    "difficulty_level": 5,
+    "question": "What is the maximum height of an AVL tree with n nodes?",
+    "options": ["O(log n)", "O(n)", "O(n^2)", "O(1)"],
+    "correct_option": "O(log n)"
+  },
+  {
+    "id": "Q201",
+    "subject": "Database Systems",
+    "topic": "SQL Basics",
+    "difficulty_level": 1,
+    "question": "Which SQL clause is used to filter records in a result set?",
+    "options": ["GROUP BY", "WHERE", "ORDER BY", "SELECT"],
+    "correct_option": "WHERE"
+  },
+  {
+    "id": "Q202",
+    "subject": "Database Systems",
+    "topic": "Normalization",
+    "difficulty_level": 2,
+    "question": "A table is in 2NF if it is in 1NF and has no:",
+    "options": ["Transitive dependencies", "Partial dependencies", "Multi-valued dependencies", "Repeating groups"],
+    "correct_option": "Partial dependencies"
+  },
+  {
+    "id": "Q203",
+    "subject": "Database Systems",
+    "topic": "Transactions",
+    "difficulty_level": 3,
+    "question": "In ACID properties, which property ensures that concurrently executing transactions do not interfere with each other?",
+    "options": ["Atomicity", "Consistency", "Isolation", "Durability"],
+    "correct_option": "Isolation"
+  },
+  {
+    "id": "Q204",
+    "subject": "Database Systems",
+    "topic": "Indexing",
+    "difficulty_level": 4,
+    "question": "Which index structure is most widely used in relational databases for range queries?",
+    "options": ["Hash Index", "B+ Tree Index", "Inverted Index", "Binary Tree Index"],
+    "correct_option": "B+ Tree Index"
+  },
+  {
+    "id": "Q205",
+    "subject": "Database Systems",
+    "topic": "Concurrency Control",
+    "difficulty_level": 5,
+    "question": "What problem occurs when a transaction reads data that has been modified by another uncommitted transaction?",
+    "options": ["Lost Update", "Dirty Read", "Non-Repeatable Read", "Phantom Read"],
+    "correct_option": "Dirty Read"
+  },
+  {
+    "id": "Q301",
+    "subject": "Computer Networks",
+    "topic": "OSI Model",
+    "difficulty_level": 1,
+    "question": "Which layer of the OSI model is responsible for IP addressing and routing?",
+    "options": ["Data Link Layer", "Network Layer", "Transport Layer", "Application Layer"],
+    "correct_option": "Network Layer"
+  },
+  {
+    "id": "Q302",
+    "subject": "Computer Networks",
+    "topic": "Transport Protocols",
+    "difficulty_level": 2,
+    "question": "Which protocol provides reliable, connection-oriented data transfer?",
+    "options": ["UDP", "IP", "TCP", "ICMP"],
+    "correct_option": "TCP"
+  },
+  {
+    "id": "Q303",
+    "subject": "Computer Networks",
+    "topic": "Subnetting",
+    "difficulty_level": 3,
+    "question": "How many usable host IP addresses are available in a /28 subnet?",
+    "options": ["16", "14", "30", "32"],
+    "correct_option": "14"
+  },
+  {
+    "id": "Q304",
+    "subject": "Computer Networks",
+    "topic": "Application Protocols",
+    "difficulty_level": 4,
+    "question": "Which DNS record type maps a domain name to an IPv6 address?",
+    "options": ["A", "CNAME", "AAAA", "MX"],
+    "correct_option": "AAAA"
+  },
+  {
+    "id": "Q305",
+    "subject": "Computer Networks",
+    "topic": "Congestion Control",
+    "difficulty_level": 5,
+    "question": "Which TCP congestion control mechanism reduces the congestion window to 1 MSS immediately upon detecting a packet loss via timeout?",
+    "options": ["Fast Retransmit", "Slow Start", "Congestion Avoidance", "Additive Increase"],
+    "correct_option": "Slow Start"
+  }
+]
